@@ -3,3 +3,15 @@
 *.test
 .DS_Store
 /testdata/*.local.json
+
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+**/key.pem
+/dist/
+/build/
+/validation/
+/artifacts/
