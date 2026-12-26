@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/io-link
+module github.com/ThingsPanel/thingspanel-plugin-io-link
 
 go 1.22
 

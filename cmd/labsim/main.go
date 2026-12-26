@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/io-link/internal/ifmreplay"
+	"github.com/ThingsPanel/thingspanel-plugin-io-link/internal/ifmreplay"
 )
 
 func main() {
